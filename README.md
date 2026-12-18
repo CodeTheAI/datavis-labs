@@ -1,4 +1,4 @@
 # Data Visualization
-Sander Eric T. Seblario
+Sander Eric T. Seblario /n
 Section 9415
 
